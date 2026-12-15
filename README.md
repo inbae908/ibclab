@@ -1,7 +1,5 @@
 # IBC Lab website
 
-Informatics in the Built Environment and Construction, University of Florida
-
 Visit **[inbae908.github.io/ibclab](https://inbae908.github.io/ibclab)**
 
 Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs) by the Greene Lab (BSD 3-Clause).
@@ -23,7 +21,8 @@ After that, every change to `main` updates the site.
 | Papers | `_data/sources.yaml` (add the DOI; GitHub fills in the rest) |
 | People | one file per person in `_members/` |
 | News | one file per post in `_posts/`, named `YYYY-MM-DD-title.md` |
-| Research themes | `research/index.md`, and the short list in `index.md` |
+| Home page text | `index.md` |
+| Research page (under construction) | `research/index.md` |
 | Colors and fonts | `_styles/-theme.scss` |
 | Other styling | `_styles/zz-lab.scss` |
 
@@ -33,6 +32,6 @@ Roles for people: `principal-investigator`, `postdoc`, `phd`, `undergrad`, `prog
 
 ## Changes from the original template
 
-- Papers live on a separate Publications page, and Research describes the themes. `_layouts/member.html` points to Publications to match.
+- Papers live on a separate Publications page instead of Research. `_layouts/member.html` points to Publications to match.
 - `big-header: false` in `_config.yaml` turns off the tall homepage header (`_includes/header.html`).
 - Lab styling is in `_styles/zz-lab.scss`.
