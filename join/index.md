@@ -19,7 +19,7 @@ We are recruiting Ph.D. students for the M.E. Rinker, Sr. School of Construction
 - Workforce development and training
 - Organizational behavior and culture
 
-Your own idea is welcome too, if it connects to [what we work on](../research).
+Your own idea is welcome too, if it connects to our [published work](../publications).
 {% endcapture %}
 
 {% capture col2 %}
