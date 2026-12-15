@@ -25,6 +25,11 @@
     - blockchain
 
 - id: doi:10.36680/j.itcon.2022.047
+  # the DOI record misprints one name, so authors are listed here
+  authors:
+    - In Bae Chung
+    - Carlos Caldas
+    - Fernanda Leite
   date: 2022-11-14
   type: paper
   description: "Analyzes how blockchain and smart contracts could address open problems in BIM-based collaboration."
