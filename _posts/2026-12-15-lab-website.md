@@ -6,7 +6,7 @@ tags:
   - recruiting
 ---
 
-The IBC Lab (Informatics in the Built Environment and Construction) is a new research group in the M.E. Rinker, Sr. School of Construction Management at the University of Florida. This site is where we will post papers, talks and openings.
+The IBC Lab is a new research group in the M.E. Rinker, Sr. School of Construction Management at the University of Florida. This site is where we will post papers, talks and openings.
 
 We are looking for Ph.D. students interested in AI and data analytics, workforce development, and organizational behavior in construction.
 
