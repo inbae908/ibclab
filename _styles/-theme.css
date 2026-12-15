@@ -1,0 +1,44 @@
+[data-dark=false] {
+  --primary: #0021a5;
+  --secondary: #dfe6ff;
+  --text: #10131f;
+  --background: #ffffff;
+  --background-alt: #f4f5f9;
+  --light-gray: #e0e0e0;
+  --gray: #808080;
+  --dark-gray: #404040;
+  --overlay: #00000020;
+}
+
+[data-dark=true] {
+  --primary: #a9bbff;
+  --secondary: #26357a;
+  --text: #ffffff;
+  --background: #0b1030;
+  --background-alt: #10173f;
+  --light-gray: #39427a;
+  --gray: #808080;
+  --dark-gray: #b0b0b0;
+  --overlay: #ffffff10;
+}
+
+:root {
+  --title: "Archivo", sans-serif;
+  --heading: "Archivo", sans-serif;
+  --body: "Source Sans 3", sans-serif;
+  --code: "Roboto Mono", monospace;
+  --large: 1.2rem;
+  --xl: 1.4rem;
+  --xxl: 1.6rem;
+  --thin: 300;
+  --regular: 400;
+  --semi-bold: 500;
+  --bold: 600;
+  --spacing: 1.65;
+  --compact: 1.5;
+  --rounded: 3px;
+  --shadow: 0 0 10px 0 var(--overlay);
+  --transition: 0.2s ease;
+}
+
+/*# sourceMappingURL=-theme.css.map */
