@@ -1,100 +1,111 @@
 # DO NOT EDIT, GENERATED AUTOMATICALLY
 
 - id: doi:10.1108/ecam-09-2025-1587
-  title: "Differences and challenges in collaborative risk management across different project delivery methods"
+  title: Differences and challenges in collaborative risk management across different
+    project delivery methods
   authors:
   - In Bae Chung
   - Carlos Caldas
-  publisher: "Engineering, Construction and Architectural Management"
+  publisher: Engineering, Construction and Architectural Management
   date: '2026-05-26'
-  link: https://doi.org/10.1108/ecam-09-2025-1587
+  link: https://doi.org/hcxcrq
   type: paper
-  description: "Explains why collaborative risk management plays out differently under different project delivery methods, and what gets in its way."
+  description: Explains why collaborative risk management plays out differently under
+    different project delivery methods, and what gets in its way.
   tags:
-    - risk management
-    - project delivery
+  - risk management
+  - project delivery
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1061/9780784485279.031
-  title: "A Literature Review of Carbon Emissions Monitoring Practices in Construction Projects"
+  title: A Literature Review of Carbon Emissions Monitoring Practices in Construction
+    Projects
   authors:
   - In Bae Chung
   - Carlos H. Caldas
-  publisher: "Construction Research Congress 2024"
+  publisher: Construction Research Congress 2024
   date: '2024-03-18'
-  link: https://doi.org/10.1061/9780784485279.031
+  link: https://doi.org/hcxcrr
   type: paper
-  description: "Reviews the technologies available for tracking a project's actual carbon emissions while it is being built."
+  description: Reviews the technologies available for tracking a project's actual
+    carbon emissions while it is being built.
   tags:
-    - sustainability
+  - sustainability
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1061/9780784485224.066
-  title: "Development of a Blockchain Prototype for Collaborative Risk Assessment of Construction Projects"
+  title: Development of a Blockchain Prototype for Collaborative Risk Assessment of
+    Construction Projects
   authors:
   - In Bae Chung
   - Carlos H. Caldas
-  publisher: "Computing in Civil Engineering 2023"
+  publisher: Computing in Civil Engineering 2023
   date: '2024-01-25'
-  link: https://doi.org/10.1061/9780784485224.066
+  link: https://doi.org/hcxcrs
   type: paper
-  description: "Moves from concept to a working prototype in which project stakeholders assess risk together on a blockchain."
+  description: Moves from concept to a working prototype in which project stakeholders
+    assess risk together on a blockchain.
   tags:
-    - risk management
-    - blockchain
+  - risk management
+  - blockchain
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.36680/j.itcon.2022.047
-  title: "An analysis of blockchain technology and smart contracts for Building Information Modeling"
+  title: An analysis of blockchain technology and smart contracts for Building Information
+    Modeling
   authors:
   - In Bae Chung
   - Carlos Caldas
-  - Fernanda Leite
-  publisher: "Journal of Information Technology in Construction"
+  - Fernanda Fernanda Leite
+  publisher: Journal of Information Technology in Construction
   date: '2022-11-14'
-  link: https://doi.org/10.36680/j.itcon.2022.047
+  link: https://doi.org/hcxcrt
   type: paper
-  description: "Analyzes how blockchain and smart contracts could address open problems in BIM-based collaboration."
+  description: Analyzes how blockchain and smart contracts could address open problems
+    in BIM-based collaboration.
   buttons:
-    - type: paper
-      text: Free full text
-      link: https://itcon.org/papers/2022_47-ITcon-Chung.pdf
+  - type: paper
+    text: Free full text
+    link: https://itcon.org/papers/2022_47-ITcon-Chung.pdf
   tags:
-    - blockchain
-    - BIM
+  - blockchain
+  - BIM
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.30953/bhty.v5.191
-  title: "Applicability of Blockchain-Based Implementation for Risk Management in Healthcare Projects"
+  title: Applicability of Blockchain-Based Implementation for Risk Management in Healthcare
+    Projects
   authors:
   - In Bae Chung
   - Carlos Caldas
-  publisher: "Blockchain in Healthcare Today"
+  publisher: Blockchain in Healthcare Today
   date: '2022-03-14'
-  link: https://doi.org/10.30953/bhty.v5.191
+  link: https://doi.org/gtd68t
   type: paper
-  description: "Proposes a model and early prototype for assessing healthcare construction risks jointly while keeping each party's input confidential."
+  description: Proposes a model and early prototype for assessing healthcare construction
+    risks jointly while keeping each party's input confidential.
   buttons:
-    - type: paper
-      text: Free full text
-      link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9907422/
+  - type: paper
+    text: Free full text
+    link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9907422/
   tags:
-    - risk management
-    - blockchain
+  - risk management
+  - blockchain
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1061/9780784483961.040
-  title: "Blockchain-Based Methodology for Collaborative Risk Assessment"
+  title: Blockchain-Based Methodology for Collaborative Risk Assessment
   authors:
   - In Bae Chung
   - Carlos H. Caldas
-  publisher: "Construction Research Congress 2022"
+  publisher: Construction Research Congress 2022
   date: '2022-03-07'
-  link: https://doi.org/10.1061/9780784483961.040
+  link: https://doi.org/gr4vr7
   type: paper
-  description: "Sets out a method for collecting risk assessments from several stakeholders without a central system."
+  description: Sets out a method for collecting risk assessments from several stakeholders
+    without a central system.
   tags:
-    - risk management
-    - blockchain
+  - risk management
+  - blockchain
   plugin: sources.py
   file: sources.yaml
