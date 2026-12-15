@@ -2,7 +2,7 @@
 
 Informatics in the Built Environment and Construction, University of Florida
 
-Visit **[website URL](#)**
+Visit **[inbae908.github.io/ibclab](https://inbae908.github.io/ibclab)**
 
 Built with [Lab Website Template](https://greene-lab.gitbook.io/lab-website-template-docs) by the Greene Lab (BSD 3-Clause).
 
