@@ -1,7 +1,7 @@
 ---
 title: Publications
 nav:
-  order: 2
+  order: 3
   tooltip: Journal and conference papers
 ---
 
