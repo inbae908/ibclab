@@ -377,5 +377,17 @@ main h1:not(:first-child) {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+header {
+  padding: 20px 24px;
+}
+
+@media (min-width: 801px) {
+  header {
+    padding: 20px max(40px, (100% - 800px) / 2);
+  }
+  nav {
+    margin-right: -5px;
+  }
+}
 
 /*# sourceMappingURL=zz-lab.css.map */
