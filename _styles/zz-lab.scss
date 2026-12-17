@@ -408,3 +408,18 @@ main h1:not(:first-child) {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+// top bar: line up with the page text
+// keep 800px here the same as $page in section.scss
+header {
+  padding: 20px 24px;
+}
+
+@media (min-width: 801px) {
+  header {
+    padding: 20px max(40px, calc((100% - 800px) / 2));
+  }
+
+  nav {
+    margin-right: -5px;
+  }
+}
