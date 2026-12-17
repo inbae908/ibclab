@@ -20,8 +20,9 @@ After that, every change to `main` updates the site.
 | Lab name, tagline, email, profile links | `_config.yaml` |
 | Papers | `_data/sources.yaml` (add the DOI; GitHub fills in the rest) |
 | People | one file per person in `_members/` |
-| News | one file per post in `_posts/`, named `YYYY-MM-DD-title.md` |
-| Home page text | `index.md` |
+| News tab | one file per post in `_posts/`, named `YYYY-MM-DD-title.md` |
+| Home page "About" and "Links" | `index.md` |
+| Home page news list | `_data/news.yaml` (newest first) |
 | Research page (under construction) | `research/index.md` |
 | Colors and fonts | `_styles/-theme.scss` |
 | Other styling | `_styles/zz-lab.scss` |
