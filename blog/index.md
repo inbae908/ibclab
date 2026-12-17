@@ -1,5 +1,6 @@
 ---
 title: News
+published: false # hidden for now; delete this line to bring the page back
 nav:
   order: 4
   tooltip: Papers, talks and people
