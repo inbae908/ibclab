@@ -1,0 +1,27 @@
+# News on the home page, newest first. The first five show under "Recent", the rest under "Older".
+# To add an item, copy the two lines of an entry, paste them at the top of the list and edit them.
+# Links are written as [words to click](address).
+
+- date: "2026-12-15"
+  text: "The IBC Lab website is live, and we are [recruiting Ph.D. students](join) 🎓"
+
+- date: "Fall 2026"
+  text: "Dr. Chung joins the University of Florida as an Assistant Professor 🐊"
+
+- date: "2026-05-26"
+  text: "Paper on collaborative risk management across project delivery methods published in [Engineering, Construction and Architectural Management](https://doi.org/10.1108/ecam-09-2025-1587) 📄"
+
+- date: "2024-03-18"
+  text: "Review of carbon emissions monitoring in construction published in the [Construction Research Congress 2024](https://doi.org/10.1061/9780784485279.031) proceedings 🌱"
+
+- date: "2024-01-25"
+  text: "Blockchain prototype for collaborative risk assessment published in [Computing in Civil Engineering 2023](https://doi.org/10.1061/9780784485224.066) 🔗"
+
+- date: "2022-11-14"
+  text: "Paper on blockchain and smart contracts for BIM published in the [Journal of Information Technology in Construction](https://doi.org/10.36680/j.itcon.2022.047) 📄"
+
+- date: "2022-03-14"
+  text: "Paper on blockchain-based risk management for healthcare projects published in [Blockchain in Healthcare Today](https://doi.org/10.30953/bhty.v5.191) 🏥"
+
+- date: "2022-03-07"
+  text: "Method for blockchain-based collaborative risk assessment published in the [Construction Research Congress 2022](https://doi.org/10.1061/9780784483961.040) proceedings 📄"
