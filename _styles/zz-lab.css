@@ -346,7 +346,7 @@ main h1:not(:first-child) {
   display: grid;
   grid-template-columns: 6.5em minmax(0, 1fr);
   gap: 0 15px;
-  max-width: 80ch;
+  max-width: none;
   margin: 10px 0;
   padding: 0;
   line-height: 1.5;
