@@ -310,5 +310,72 @@ h1.center {
     max-width: none;
   }
 }
+main h1:not(:first-child) {
+  margin-top: 45px;
+}
+
+.news,
+.news[open] {
+  margin: 10px 0;
+  padding: 0;
+  border: none;
+}
+
+.news summary,
+.news[open] summary {
+  width: max-content;
+  margin: 0;
+  padding: 5px 0;
+  background: none;
+  font-weight: var(--semi-bold);
+  cursor: pointer;
+}
+
+.news summary:hover {
+  color: var(--primary);
+}
+
+.news ul,
+.links {
+  margin: 10px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.news li {
+  display: grid;
+  grid-template-columns: 6.5em minmax(0, 1fr);
+  gap: 0 15px;
+  max-width: 80ch;
+  margin: 10px 0;
+  padding: 0;
+  line-height: 1.5;
+}
+
+.news-date {
+  color: var(--dark-gray);
+  font-variant-numeric: tabular-nums;
+}
+
+.links li {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 10px 0;
+  padding: 0;
+}
+
+.links .icon {
+  flex: none;
+  width: 1.5em;
+  color: var(--primary);
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .news li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
 
 /*# sourceMappingURL=zz-lab.css.map */
