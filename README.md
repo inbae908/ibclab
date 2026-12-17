@@ -20,7 +20,7 @@ After that, every change to `main` updates the site.
 | Lab name, tagline, email, profile links | `_config.yaml` |
 | Papers | `_data/sources.yaml` (add the DOI; GitHub fills in the rest) |
 | People | one file per person in `_members/` |
-| News tab | one file per post in `_posts/`, named `YYYY-MM-DD-title.md` |
+| Hidden pages (News and Join) | delete the `published: false` line in `blog/index.md`, `join/index.md` and each file in `_posts/` |
 | Home page "About" and "Links" | `index.md` |
 | Home page news list | `_data/news.yaml` (newest first) |
 | Research page (under construction) | `research/index.md` |
