@@ -1,5 +1,6 @@
 ---
 title: The IBC Lab is recruiting
+published: false # hidden for now; delete this line to bring this post back
 image: images/hero-card.svg
 author: in-bae-chung
 tags:
