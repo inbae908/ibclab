@@ -12,11 +12,11 @@
 
 [data-dark=true] {
   --primary: #a9bbff;
-  --secondary: #26357a;
+  --secondary: #3a3a3a;
   --text: #ffffff;
-  --background: #0b1030;
-  --background-alt: #10173f;
-  --light-gray: #39427a;
+  --background: #1e1e1e;
+  --background-alt: #262626;
+  --light-gray: #4a4a4a;
   --gray: #808080;
   --dark-gray: #b0b0b0;
   --overlay: #ffffff10;

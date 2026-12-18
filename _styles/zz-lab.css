@@ -1,5 +1,5 @@
 :root {
-  --brand: #0021a5;
+  --brand: #4a4a4a;
   --accent: #fa4616;
 }
 
@@ -388,6 +388,21 @@ header {
   nav {
     margin-right: -5px;
   }
+}
+.pub-list {
+  margin: 20px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pub-list li {
+  margin: 0 0 22px;
+  padding: 0;
+  line-height: 1.5;
+}
+
+.pub-title {
+  font-weight: var(--semi-bold);
 }
 
 /*# sourceMappingURL=zz-lab.css.map */
