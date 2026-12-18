@@ -5,7 +5,7 @@
 
 The IBC Lab, led by [Dr. In Bae Chung](members/in-bae-chung) in the M.E. Rinker, Sr. School of Construction Management at the University of Florida, studies how construction projects are managed and how their performance can be improved. We focus on collaborative risk management, performance benchmarking, and the use of data analytics, AI and blockchain to support project decisions. We also study the workforce and organizational practices that projects depend on.
 
-# News
+# Updates
 
 {% assign recent = site.data.news | slice: 0, 5 %}
 {% assign older = site.data.news | slice: 5, 1000 %}
