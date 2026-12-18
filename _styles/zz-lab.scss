@@ -280,9 +280,14 @@ h1.center {
   color: var(--text);
 }
 
+// no alternating gray behind page sections
+main > section:nth-of-type(even) {
+  background: none;
+}
+
 // person beside their biography
 @media (min-width: 800px) {
-  section:has(> .float) > :not(.float) {
+  section:has(> .float) > .float ~ :not(.float) {
     margin-left: 260px;
   }
 }
