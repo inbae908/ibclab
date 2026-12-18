@@ -2,8 +2,8 @@
 name: In Bae Chung, Ph.D.
 image: images/portrait-placeholder.svg
 role: principal-investigator
-description: Principal Investigator
-affiliation: Assistant Professor, University of Florida
+description: Assistant Professor
+affiliation: University of Florida
 aliases:
   - In Bae Chung
   - I. B. Chung
