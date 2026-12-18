@@ -10,11 +10,6 @@
   date: '2026-05-26'
   link: https://doi.org/hcxcrq
   type: paper
-  description: Explains why collaborative risk management plays out differently under
-    different project delivery methods, and what gets in its way.
-  tags:
-  - risk management
-  - project delivery
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1061/9780784485279.031
@@ -27,10 +22,6 @@
   date: '2024-03-18'
   link: https://doi.org/hcxcrr
   type: paper
-  description: Reviews the technologies available for tracking a project's actual
-    carbon emissions while it is being built.
-  tags:
-  - sustainability
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1061/9780784485224.066
@@ -43,11 +34,6 @@
   date: '2024-01-25'
   link: https://doi.org/hcxcrs
   type: paper
-  description: Moves from concept to a working prototype in which project stakeholders
-    assess risk together on a blockchain.
-  tags:
-  - risk management
-  - blockchain
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.36680/j.itcon.2022.047
@@ -61,15 +47,10 @@
   date: '2022-11-14'
   link: https://doi.org/hcxcrt
   type: paper
-  description: Analyzes how blockchain and smart contracts could address open problems
-    in BIM-based collaboration.
   buttons:
   - type: paper
     text: Free full text
     link: https://itcon.org/papers/2022_47-ITcon-Chung.pdf
-  tags:
-  - blockchain
-  - BIM
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.30953/bhty.v5.191
@@ -82,15 +63,10 @@
   date: '2022-03-14'
   link: https://doi.org/gtd68t
   type: paper
-  description: Proposes a model and early prototype for assessing healthcare construction
-    risks jointly while keeping each party's input confidential.
   buttons:
   - type: paper
     text: Free full text
     link: https://pmc.ncbi.nlm.nih.gov/articles/PMC9907422/
-  tags:
-  - risk management
-  - blockchain
   plugin: sources.py
   file: sources.yaml
 - id: doi:10.1061/9780784483961.040
@@ -102,10 +78,5 @@
   date: '2022-03-07'
   link: https://doi.org/gr4vr7
   type: paper
-  description: Sets out a method for collecting risk assessments from several stakeholders
-    without a central system.
-  tags:
-  - risk management
-  - blockchain
   plugin: sources.py
   file: sources.yaml
