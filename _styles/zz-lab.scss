@@ -11,6 +11,8 @@
 
 html {
   font-size: 17px;
+  // keep room for the scrollbar on every page, so the top bar never shifts
+  scrollbar-gutter: stable;
 }
 
 body,
